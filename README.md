@@ -1,14 +1,14 @@
-# 🚀 C++/Data Structures & Algorithms Fundamentals
+# C++/Data Structures & Algorithms Fundamentals
 
 > 💡 **Note:** This repository is a ongoing learning effort and is currently **not completed**. Some files or folders may be empty or in progress as I take my time to learn and implement each concept.
 
 ---
 
-This repository serves as a structured timeline of my learning journey, moving from basic syntax to complex data structures and algorithms.
+This repository serves as a structured timeline of my C++ and DSA learning journey, moving from basic syntax to complex data structures and algorithms.
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 The project right now is organized logically into three major phases:
 
@@ -18,7 +18,7 @@ The project right now is organized logically into three major phases:
 
 ---
 
-## 🛠️ Environment Setup
+## Environment Setup
 
 Before running the code, you need to ensure you have `Git` and a `C++` compiler installed on your machine. Follow the guide below for your operating system:
 
@@ -57,7 +57,7 @@ xcode-select --install
 
 ---
 
-## 💻️ Running Code Locally
+## Running Code Locally
 
 ### 1. Clone the repository:
 
@@ -103,12 +103,12 @@ Run the following command in your respective terminal:
 
 ---
 
-## 📄 License
+## License
 
 This Repository is open-source and licensed under the MIT License - see at [LICENSE](LICENSE).
 
 ---
 
-`thank you for reading, have a nice day ahead 👋`
+`thank you for visiting the repo, have a nice day ahead`
 
 -- kikyoito
