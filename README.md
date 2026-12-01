@@ -1,22 +1,16 @@
 # C++/Data Structures & Algorithms Fundamentals
 
-> 💡 **Note:** This repository is a ongoing learning effort and is currently **not completed**. Some files or folders may be empty or in progress as I take my time to learn and implement each concept.
-
----
+> 💡 **Note:** This repository is an ongoing learning effort and is currently **not completed**. Some files or folders may be empty or in progress as I take my time to learn and implement each concept.
 
 This repository serves as a structured timeline of my C++ and DSA learning journey, moving from basic syntax to complex data structures and algorithms.
 
----
-
 ## Repository Structure
 
-The project right now is organized logically into three major phases:
+The project right now is organized logically into two major phases:
 
 - **`01_cpp_fundamentals/`** - Core language concepts including basic syntax, pointers, references and more.
 
 - **`02_data-structures_algorithms/`** - Implementations of standard data structures and problem solving including Linked Lists, Array, String, Searching/Sorting, Recursion and more.
-
----
 
 ## Environment Setup
 
@@ -55,19 +49,15 @@ macOS makes this incredibly simple via the Terminal. Running this command will p
 xcode-select --install
 ```
 
----
-
 ## Running Code Locally
 
 ### 1. Clone the repository:
 
-Open terminal in a folder (the one you would like to clone the repo in) and run the following command in your respective terminal/konsole:
+Open terminal in a folder (the one you would like to clone the repo in) and run the following command in your respective terminal:
 
 ```bash
 git clone https://github.com/rensyntax/cpp-dsa-fundamentals.git
 ```
-
-> `git clone example.git` is command which you use when you want to clone any public repository from github to your local system.
 
 ### 2. Navigate into the directory:
 
@@ -76,8 +66,6 @@ Run the following command to navigate to following files of repo:
 ```bash
 cd cpp-dsa-fundamentals/01_cpp_fundamentals/basic_syntax
 ```
-
-> `cd example_folder` is the command you run when you want to navigate between folders in terminal, using `cd ..` you can return back to location before the `example_folder` or any folder for that matter.
 
 > [!NOTE]
 > Replace `01_cpp_fundamentals/basic_syntax` to whatever location you want to navigate.
@@ -90,22 +78,14 @@ Run the following command in your respective terminal:
   g++ main.cpp -o main
 ```
 
-> `g++ main.cpp` tells compiler to compile file named `main.cpp`.
-> `-o main` tells the compiler to name the binary output file `main`,
-> If you just run `g++ main.cpp` compiler will compile the file and give default name `a.out` to binary output file.
-
 > [!NOTE]
 > replace `main.cpp` with the name of the file you would like to run.
 
----
-
 > 📝 **Small Note:** You might notice that some of the code inside the `01_cpp_fundamentals/` directory looks a bit messy, slightly incorrect, or even cringe. This is entirely intentional. That code is from when i just started learning C++ and Instead of rewriting or deleting it to look perfect, I have chosen to leave it exactly as it was written.
-
----
 
 ## License
 
-This Repository is open-source and licensed under the MIT License - see at [LICENSE](LICENSE).
+This Repository is open-source and licensed under the MIT License - see the [LICENSE](LICENSE).
 
 ---
 
